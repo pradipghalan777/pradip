@@ -92,7 +92,7 @@
   const root = document.createElement('div');
   root.id = 'rb-root';
   root.innerHTML = `
-    <button id="rb-launch" aria-label="Know about Rajesh here. Open AI assistant" aria-expanded="false" aria-controls="rb-panel">
+    <button id="rb-launch" aria-label="Know about Pradip here. Open AI assistant" aria-expanded="false" aria-controls="rb-panel">
       <span class="rb-say">Ask NEURON v1.1<span class="rb-wave">👋</span></span>
       <span class="rb-me">${FACE}</span>
     </button>
@@ -120,10 +120,10 @@
 
       <div class="rb-foot">
         <form id="rb-form" autocomplete="off">
-          <textarea id="rb-input" rows="1" placeholder="Ask NEURON about Rajesh or anything in tech..."></textarea>
+         <textarea id="rb-input" rows="1" placeholder="Ask NEURON about Pradip or anything in tech..."></textarea>
           <button id="rb-send" type="submit" aria-label="Send message" disabled>${I.send}</button>
         </form>
-        <p class="rb-hint">Tech answers show their sources.</p>
+        <p class="rb-hint">Tech answers show their sources. · Developed by Rajesh</p>
       </div>
     </div>`;
   document.body.appendChild(root);
